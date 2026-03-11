@@ -25,7 +25,7 @@ Raw CSV data generated using Python scripts.
 Problem statement, solution methodology, and business insights.
 
 ### 📁 [03_Dashboard_Exports](03_Dashboard_Exports)
-Final dashboard exports (PNG + PDF).
+Final dashboard exports (Image + PDF).
 
 ### 📁 [04_Resources](04_Resources)
 Data dictionary and KPI definitions.
