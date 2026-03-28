@@ -36,9 +36,7 @@ Main Excel workbook containing:
 - DAX measures
 - KPI cards
 - Interactive dashboard
-
 ---
-
 ## 🔍 Key Highlights
 
 - Revenue analysis with YoY comparison
